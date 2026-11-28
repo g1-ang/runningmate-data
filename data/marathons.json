@@ -1,371 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-22T07:37:16+09:00",
+  "generatedAt": "2026-11-29T08:08:31+09:00",
   "source": "roadrun.co.kr (마라톤온라인)",
   "marathons": [
-    {
-      "id": "F6646D6B-DB92-52E7-A8EF-C50EB40A686A",
-      "name": "천안시장배 대한독립천안트레일런산악등반대회",
-      "region": "대전",
-      "courses": [
-        "10km"
-      ],
-      "registrationOpenDate": "2026-10-22T09:00:00+09:00",
-      "registrationCloseDate": "2026-11-15T09:00:00+09:00",
-      "announcementDate": "2026-11-14T09:00:00+09:00",
-      "raceDate": "2026-11-21T09:00:00+09:00",
-      "venue": "천안 독립기념관 태극기광장",
-      "officialURL": "http://www.roadrun.co.kr/schedule/view.php?no=41938",
-      "organizer": "천안시, 천안시체육회",
-      "entryFee": "",
-      "sourceID": "41938",
-      "source": "roadrun.co.kr"
-    },
-    {
-      "id": "D8CBE968-4A63-5741-A0E1-477184F3502E",
-      "name": "2026 GETR구미 에코 트레일레이스",
-      "region": "대구",
-      "courses": [
-        "10km",
-        "Half"
-      ],
-      "registrationOpenDate": "2026-09-11T09:00:00+09:00",
-      "registrationCloseDate": "2026-10-30T09:00:00+09:00",
-      "announcementDate": "2026-11-14T09:00:00+09:00",
-      "raceDate": "2026-11-21T09:00:00+09:00",
-      "venue": "구미시 경운대학교",
-      "officialURL": "http://www.roadrun.co.kr/schedule/view.php?no=41885",
-      "organizer": "구미러닝크루",
-      "entryFee": "",
-      "sourceID": "41885",
-      "source": "roadrun.co.kr"
-    },
-    {
-      "id": "CF83E9E6-B457-56BE-BDA3-E3ACD9429E06",
-      "name": "2026 서울 라이프마라톤(가을)",
-      "region": "서울",
-      "courses": [
-        "5km",
-        "10km",
-        "Half"
-      ],
-      "registrationOpenDate": "2026-08-10T09:00:00+09:00",
-      "registrationCloseDate": "2026-11-20T09:00:00+09:00",
-      "announcementDate": "2026-11-14T09:00:00+09:00",
-      "raceDate": "2026-11-21T09:00:00+09:00",
-      "venue": "평화의공원 평화광장",
-      "officialURL": "http://www.roadrun.co.kr/schedule/view.php?no=41894",
-      "organizer": "(주)1986프로덕션",
-      "entryFee": "",
-      "sourceID": "41894",
-      "source": "roadrun.co.kr"
-    },
-    {
-      "id": "03A7167C-1946-5E6E-A8F9-46B7441114C2",
-      "name": "런텐 14차 레이스 JUST RUN10 대구",
-      "region": "대구",
-      "courses": [
-        "5km",
-        "10km"
-      ],
-      "registrationOpenDate": "2026-09-11T09:00:00+09:00",
-      "registrationCloseDate": "2026-11-08T09:00:00+09:00",
-      "announcementDate": "2026-11-14T09:00:00+09:00",
-      "raceDate": "2026-11-21T09:00:00+09:00",
-      "venue": "금호강 러닝성지",
-      "officialURL": "http://www.roadrun.co.kr/schedule/view.php?no=41868",
-      "organizer": "(주)러닝브레이커,전국러닝협회",
-      "entryFee": "",
-      "sourceID": "41868",
-      "source": "roadrun.co.kr"
-    },
-    {
-      "id": "47B2F152-68A7-5105-A499-A2EC854DAC5D",
-      "name": "GIVE RUN 2026 부산",
-      "region": "부산",
-      "courses": [
-        "5km",
-        "10km"
-      ],
-      "registrationOpenDate": "2026-09-16T09:00:00+09:00",
-      "registrationCloseDate": "2026-11-08T09:00:00+09:00",
-      "announcementDate": "2026-11-14T09:00:00+09:00",
-      "raceDate": "2026-11-21T09:00:00+09:00",
-      "venue": "부산 대저생태공원",
-      "officialURL": "http://www.roadrun.co.kr/schedule/view.php?no=41789",
-      "organizer": "굿피플",
-      "entryFee": "",
-      "sourceID": "41789",
-      "source": "roadrun.co.kr"
-    },
-    {
-      "id": "E2EF24C4-0B51-59F7-AE14-D666710E4283",
-      "name": "2026 남해트레일레이스(가을)",
-      "region": "서울",
-      "courses": [
-        "Full"
-      ],
-      "registrationOpenDate": "2026-08-10T09:00:00+09:00",
-      "registrationCloseDate": "2026-11-15T09:00:00+09:00",
-      "announcementDate": "2026-11-14T09:00:00+09:00",
-      "raceDate": "2026-11-21T09:00:00+09:00",
-      "venue": "남해공설운동장",
-      "officialURL": "http://www.roadrun.co.kr/schedule/view.php?no=41748",
-      "organizer": "주식회사 락앤런",
-      "entryFee": "",
-      "sourceID": "41748",
-      "source": "roadrun.co.kr"
-    },
-    {
-      "id": "99C29796-1F4C-5581-AA03-55B927EB6CCC",
-      "name": "K-거상 트레일 러닝 대회",
-      "region": "서울",
-      "courses": [
-        "5km"
-      ],
-      "registrationOpenDate": "2026-09-28T09:00:00+09:00",
-      "registrationCloseDate": "2026-11-21T09:00:00+09:00",
-      "announcementDate": "2026-11-14T09:00:00+09:00",
-      "raceDate": "2026-11-21T09:00:00+09:00",
-      "venue": "의령여자중학교(경남 의령)",
-      "officialURL": "http://www.roadrun.co.kr/schedule/view.php?no=41899",
-      "organizer": "경남관광재단",
-      "entryFee": "",
-      "sourceID": "41899",
-      "source": "roadrun.co.kr"
-    },
-    {
-      "id": "E6E0FB17-8555-5764-A99F-A9D52C5B36AE",
-      "name": "2026 세정 가을바람 유러닝페스타",
-      "region": "경기",
-      "courses": [
-        "5km",
-        "10km"
-      ],
-      "registrationOpenDate": "2026-07-08T09:00:00+09:00",
-      "registrationCloseDate": "2026-11-07T09:00:00+09:00",
-      "announcementDate": "2026-11-14T09:00:00+09:00",
-      "raceDate": "2026-11-21T09:00:00+09:00",
-      "venue": "하남 미사리 조정경기장",
-      "officialURL": "http://www.roadrun.co.kr/schedule/view.php?no=41673",
-      "organizer": "주식회사 세정",
-      "entryFee": "",
-      "sourceID": "41673",
-      "source": "roadrun.co.kr"
-    },
-    {
-      "id": "25C2AB47-A116-5A48-9302-85C6438C04C8",
-      "name": "2026 아식스 서울신문 고프리런",
-      "region": "서울",
-      "courses": [
-        "10km",
-        "Half"
-      ],
-      "registrationOpenDate": "2026-09-01T09:00:00+09:00",
-      "registrationCloseDate": "2026-10-21T09:00:00+09:00",
-      "announcementDate": "2026-11-14T09:00:00+09:00",
-      "raceDate": "2026-11-21T09:00:00+09:00",
-      "venue": "여의도공원 문화의마당",
-      "officialURL": "http://www.roadrun.co.kr/schedule/view.php?no=41865",
-      "organizer": "서울신문/ 아식스",
-      "entryFee": "",
-      "sourceID": "41865",
-      "source": "roadrun.co.kr"
-    },
-    {
-      "id": "7614D944-CAC2-55B6-83C9-E61F23183354",
-      "name": "제19회 대구광역시장기 생활체육 육상대회",
-      "region": "대구",
-      "courses": [
-        "10km"
-      ],
-      "registrationOpenDate": "2026-10-15T09:00:00+09:00",
-      "registrationCloseDate": "2026-11-05T09:00:00+09:00",
-      "announcementDate": "2026-11-15T09:00:00+09:00",
-      "raceDate": "2026-11-22T09:00:00+09:00",
-      "venue": "대구스타디움",
-      "officialURL": "http://www.roadrun.co.kr/schedule/view.php?no=41925",
-      "organizer": "대구광역시체육회",
-      "entryFee": "",
-      "sourceID": "41925",
-      "source": "roadrun.co.kr"
-    },
-    {
-      "id": "E1A6D861-D8C1-5337-83AA-FC2A285D0D61",
-      "name": "마르 백야드울트라6",
-      "region": "제주",
-      "courses": [
-        "5km",
-        "10km",
-        "Half",
-        "Full"
-      ],
-      "registrationOpenDate": "2026-11-01T09:00:00+09:00",
-      "registrationCloseDate": "2026-11-20T09:00:00+09:00",
-      "announcementDate": "2026-11-15T09:00:00+09:00",
-      "raceDate": "2026-11-22T09:00:00+09:00",
-      "venue": "제주시 월각로 783",
-      "officialURL": "http://www.roadrun.co.kr/schedule/view.php?no=41972",
-      "organizer": "(주)마르어드벤처",
-      "entryFee": "",
-      "sourceID": "41972",
-      "source": "roadrun.co.kr"
-    },
-    {
-      "id": "14C7F52D-C261-5748-9AEC-6BBA22C4B1AA",
-      "name": "부산항일학생의거86주년기념 부산시민이어달리기",
-      "region": "부산",
-      "courses": [
-        "10km"
-      ],
-      "registrationOpenDate": "2026-10-13T09:00:00+09:00",
-      "registrationCloseDate": "2026-11-09T09:00:00+09:00",
-      "announcementDate": "2026-11-15T09:00:00+09:00",
-      "raceDate": "2026-11-22T09:00:00+09:00",
-      "venue": "부산시내 중앙로구덕운동장~초읍",
-      "officialURL": "http://www.roadrun.co.kr/schedule/view.php?no=41908",
-      "organizer": "(사)부산항일학생의거기념사업회",
-      "entryFee": "",
-      "sourceID": "41908",
-      "source": "roadrun.co.kr"
-    },
-    {
-      "id": "E734B316-FB24-519B-A709-2B93D262877B",
-      "name": "2026 인천마라톤",
-      "region": "경기",
-      "courses": [
-        "5km",
-        "10km",
-        "Full"
-      ],
-      "registrationOpenDate": "2026-09-07T09:00:00+09:00",
-      "registrationCloseDate": "2026-09-08T09:00:00+09:00",
-      "announcementDate": "2026-11-15T09:00:00+09:00",
-      "raceDate": "2026-11-22T09:00:00+09:00",
-      "venue": "인천아시아드 주경기장, 운서역",
-      "officialURL": "http://www.roadrun.co.kr/schedule/view.php?no=41832",
-      "organizer": "인천시,대한육상경기연맹",
-      "entryFee": "",
-      "sourceID": "41832",
-      "source": "roadrun.co.kr"
-    },
-    {
-      "id": "665D2B2D-8634-5E85-9D1E-4745E598A1E1",
-      "name": "자이스 스마일 레이스",
-      "region": "서울",
-      "courses": [
-        "5km",
-        "10km"
-      ],
-      "registrationOpenDate": "2026-08-24T09:00:00+09:00",
-      "registrationCloseDate": "2026-10-18T09:00:00+09:00",
-      "announcementDate": "2026-11-15T09:00:00+09:00",
-      "raceDate": "2026-11-22T09:00:00+09:00",
-      "venue": "여의도공원 문화의 마당",
-      "officialURL": "http://www.roadrun.co.kr/schedule/view.php?no=41768",
-      "organizer": "ZEISS/런코리아",
-      "entryFee": "",
-      "sourceID": "41768",
-      "source": "roadrun.co.kr"
-    },
-    {
-      "id": "3AA951A6-47F0-5A38-A326-EF4E91D209CD",
-      "name": "2026 서울 억새풀 마라톤대회",
-      "region": "서울",
-      "courses": [
-        "5km",
-        "10km",
-        "Half"
-      ],
-      "registrationOpenDate": "2026-08-20T09:00:00+09:00",
-      "registrationCloseDate": "2026-11-15T09:00:00+09:00",
-      "announcementDate": "2026-11-15T09:00:00+09:00",
-      "raceDate": "2026-11-22T09:00:00+09:00",
-      "venue": "(영등포) 영롱이 억새구장",
-      "officialURL": "http://www.roadrun.co.kr/schedule/view.php?no=41774",
-      "organizer": "세계일보, (사)한국마라톤연맹",
-      "entryFee": "",
-      "sourceID": "41774",
-      "source": "roadrun.co.kr"
-    },
-    {
-      "id": "E5CF79AE-63F6-5569-8D81-F47AB8B49960",
-      "name": "2026 평화의숲 마라톤",
-      "region": "서울",
-      "courses": [
-        "5km",
-        "10km"
-      ],
-      "registrationOpenDate": "2026-08-03T09:00:00+09:00",
-      "registrationCloseDate": "2026-11-15T09:00:00+09:00",
-      "announcementDate": "2026-11-15T09:00:00+09:00",
-      "raceDate": "2026-11-22T09:00:00+09:00",
-      "venue": "상암 월드컵공원 평화광장",
-      "officialURL": "http://www.roadrun.co.kr/schedule/view.php?no=41763",
-      "organizer": "세계평화사랑연맹",
-      "entryFee": "",
-      "sourceID": "41763",
-      "source": "roadrun.co.kr"
-    },
-    {
-      "id": "4BAA6F3A-E7C8-59F1-979D-350A2145DD5F",
-      "name": "2026 김대중마라톤대회",
-      "region": "경기",
-      "courses": [
-        "5km",
-        "10km",
-        "Half"
-      ],
-      "registrationOpenDate": "2026-09-01T09:00:00+09:00",
-      "registrationCloseDate": "2026-10-01T09:00:00+09:00",
-      "announcementDate": "2026-11-15T09:00:00+09:00",
-      "raceDate": "2026-11-22T09:00:00+09:00",
-      "venue": "목포종합경기장",
-      "officialURL": "http://www.roadrun.co.kr/schedule/view.php?no=41803",
-      "organizer": "김대중마라톤대회 조직위원회",
-      "entryFee": "",
-      "sourceID": "41803",
-      "source": "roadrun.co.kr"
-    },
-    {
-      "id": "25A1F543-311E-5390-808D-06AD1248BCB2",
-      "name": "2026 무주반딧불평화마라톤",
-      "region": "광주",
-      "courses": [
-        "5km",
-        "10km",
-        "Half"
-      ],
-      "registrationOpenDate": "2026-09-01T09:00:00+09:00",
-      "registrationCloseDate": "2026-10-31T09:00:00+09:00",
-      "announcementDate": "2026-11-15T09:00:00+09:00",
-      "raceDate": "2026-11-22T09:00:00+09:00",
-      "venue": "무주 등나무운동장",
-      "officialURL": "http://www.roadrun.co.kr/schedule/view.php?no=41841",
-      "organizer": "무주마라톤협회/평화마라톤조직위",
-      "entryFee": "",
-      "sourceID": "41841",
-      "source": "roadrun.co.kr"
-    },
-    {
-      "id": "9ECE1AFF-1E83-56A5-8C5C-08B484AD61AB",
-      "name": "제6회 고용노동부장관배 직장인마라톤대회",
-      "region": "경기",
-      "courses": [
-        "5km",
-        "10km"
-      ],
-      "registrationOpenDate": "2026-09-09T09:00:00+09:00",
-      "registrationCloseDate": "2026-09-30T09:00:00+09:00",
-      "announcementDate": "2026-11-15T09:00:00+09:00",
-      "raceDate": "2026-11-22T09:00:00+09:00",
-      "venue": "하남미사경정공원일원",
-      "officialURL": "http://www.roadrun.co.kr/schedule/view.php?no=41859",
-      "organizer": "나눔레이스조직위원회",
-      "entryFee": "",
-      "sourceID": "41859",
-      "source": "roadrun.co.kr"
-    },
     {
       "id": "FC9071A1-B122-5FA0-9237-AB262EDD7CB1",
       "name": "목욕런 2026",
@@ -821,7 +458,7 @@
         "Half"
       ],
       "registrationOpenDate": "2026-08-14T09:00:00+09:00",
-      "registrationCloseDate": "2026-11-20T09:00:00+09:00",
+      "registrationCloseDate": "2026-11-30T09:00:00+09:00",
       "announcementDate": "2026-11-29T09:00:00+09:00",
       "raceDate": "2026-12-06T09:00:00+09:00",
       "venue": "정서진 아라타워",
@@ -991,7 +628,7 @@
         "10km"
       ],
       "registrationOpenDate": "2026-10-21T09:00:00+09:00",
-      "registrationCloseDate": "2026-11-20T09:00:00+09:00",
+      "registrationCloseDate": "2026-12-01T09:00:00+09:00",
       "announcementDate": "2026-12-05T09:00:00+09:00",
       "raceDate": "2026-12-12T09:00:00+09:00",
       "venue": "탄천종합운동장",
@@ -1114,6 +751,25 @@
       "organizer": "기호일보, 로드스포츠",
       "entryFee": "",
       "sourceID": "41935",
+      "source": "roadrun.co.kr"
+    },
+    {
+      "id": "40FB8F3D-1712-5795-BC44-28C0517C6522",
+      "name": "2026금산 송년 무료 초청 마라톤 축제",
+      "region": "대전",
+      "courses": [
+        "10km",
+        "Full"
+      ],
+      "registrationOpenDate": "2026-11-24T09:00:00+09:00",
+      "registrationCloseDate": "2026-12-11T09:00:00+09:00",
+      "announcementDate": "2026-12-12T09:00:00+09:00",
+      "raceDate": "2026-12-19T09:00:00+09:00",
+      "venue": "금산세계인삼엑스포주차장",
+      "officialURL": "http://www.roadrun.co.kr/schedule/view.php?no=41994",
+      "organizer": "전국마라톤협회",
+      "entryFee": "",
+      "sourceID": "41994",
       "source": "roadrun.co.kr"
     },
     {
