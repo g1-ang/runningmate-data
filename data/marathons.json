@@ -1,45 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T05:42:20+09:00",
+  "generatedAt": "2026-12-27T06:13:03+09:00",
   "source": "roadrun.co.kr (마라톤온라인)",
   "marathons": [
-    {
-      "id": "40FB8F3D-1712-5795-BC44-28C0517C6522",
-      "name": "2026금산 송년 무료 초청 마라톤 축제",
-      "region": "대전",
-      "courses": [
-        "10km",
-        "Full"
-      ],
-      "registrationOpenDate": "2026-11-24T09:00:00+09:00",
-      "registrationCloseDate": "2026-12-01T09:00:00+09:00",
-      "announcementDate": "2026-12-12T09:00:00+09:00",
-      "raceDate": "2026-12-19T09:00:00+09:00",
-      "venue": "금산세계인삼엑스포주차장",
-      "officialURL": "http://www.roadrun.co.kr/schedule/view.php?no=41994",
-      "organizer": "전국마라톤협회",
-      "entryFee": "",
-      "sourceID": "41994",
-      "source": "roadrun.co.kr"
-    },
-    {
-      "id": "A8300643-887C-522E-8103-1A3122165F07",
-      "name": "경주 통포트레일",
-      "region": "서울",
-      "courses": [
-        "10km"
-      ],
-      "registrationOpenDate": "2026-08-29T09:00:00+09:00",
-      "registrationCloseDate": "2026-12-26T09:00:00+09:00",
-      "announcementDate": "2026-12-20T09:00:00+09:00",
-      "raceDate": "2026-12-27T09:00:00+09:00",
-      "venue": "경주남산 통일전주차장",
-      "officialURL": "http://www.roadrun.co.kr/schedule/view.php?no=41787",
-      "organizer": "명품트레일런",
-      "entryFee": "",
-      "sourceID": "41787",
-      "source": "roadrun.co.kr"
-    },
     {
       "id": "27FB7C22-D05D-50C9-A953-D3227505ED48",
       "name": "대회취소",
